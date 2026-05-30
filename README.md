@@ -20,7 +20,7 @@ $ cat projects.txt
 
   DadonasOS  · kernel em C + Assembly (bootloader próprio)
   WFHUB      · SaaS Django p/ marketing digital
-  Sindesi    · marca freelance de desenvolvimento
+  Cinder     . Graphical engine for desktop projects
 
 $ cat hobbies.txt
 
